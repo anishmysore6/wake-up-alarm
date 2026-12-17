@@ -1,0 +1,7 @@
+# Project 8 - The Wake-Up Alarm
+# Install with:   python -m pip install -r requirements.txt
+
+mediapipe>=0.10.14     # face tracking (also installs opencv and numpy)
+piper-tts>=1.3.0       # Piper voice system (runs locally)
+sounddevice>=0.5       # plays the alarm sound
+numpy
